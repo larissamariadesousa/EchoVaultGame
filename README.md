@@ -21,9 +21,6 @@ Reach the exit before the battery runs out.
 - 3 stars per vault: escape, finish within par, collect the data chip
 - Progress and stars are saved between sessions
 
-<p align="center">
-  <img src="docs/images/vault_room.png" alt="Vault room tileset" width="640">
-</p>
 
 ## Controls
 | Key | Action |
