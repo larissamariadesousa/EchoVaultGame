@@ -1,4 +1,4 @@
-# ECHO VAULT
+# ECHO VAULT 🎮🤖
 
 <p align="center">
   <img src="docs/images/cover.png" alt="ECHO VAULT cover" width="480">
