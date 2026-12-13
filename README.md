@@ -21,7 +21,6 @@ Reach the exit before the battery runs out.
 - 3 stars per vault: escape, finish within par, collect the data chip
 - Progress and stars are saved between sessions
 
-
 ## Controls
 | Key | Action |
 |---|---|
@@ -58,4 +57,4 @@ docs/images/     Images used in this README
 - AI use: Claude (Anthropic) was used as a coding assistant for parts of the C# scripts and project setup.
 
 ---
-Larissa Maria de Sousa · Dorset College Dublin · 2026
+Larissa Maria de Sousa · 2026
